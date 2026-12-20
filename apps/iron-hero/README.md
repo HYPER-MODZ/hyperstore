@@ -1,13 +1,21 @@
-# Iron Hero v1.8
+# Iron Hero — Android app
 
-Hands-free counting game app for Android.
+Iron Hero is a hands-free target-counting boss-fight game for Android.
+
+- Say your counting word and the count goes up by one (big tap button as backup)
+- Every 30-minute period is a boss fight: your count is the attack
+- Coins unlock new tools and characters; progress is saved in a calendar history
+- Two hero roles: Iron Hero and Sewing Hero
+- Works offline; counts sync when internet returns
 
 ## Download
-Download iron-hero.apk from this folder.
+
+Latest version: **v1.10** — use the Download button on the website, or get the file from this repo's Releases page.
 
 ## Install
-1. Download the APK file.
-2. Tap the downloaded file.
-3. If Android asks, allow installing from your browser.
-4. Tap Install, then open Iron Hero.
-5. Log in with the username and PIN given to you by the app owner or your team leader.  
+
+1. Download `iron-hero.apk`.
+2. Open the downloaded file and tap **Install**. If Android asks, allow installs from your browser.
+3. Open Iron Hero and log in with the username and 4-digit PIN given by the owner or team leader.
+
+Made by Lakshitha (HYPER-MODZ).
