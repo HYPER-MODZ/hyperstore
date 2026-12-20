@@ -10,7 +10,7 @@ Iron Hero is a hands-free target-counting boss-fight game for Android.
 
 ## Download
 
-Latest version: **v1.10** — use the Download button on the website, or get the file from this repo's Releases page.
+Latest version: **v1.12** — use the Download button on the website, or get the file from this repo's Releases page.
 
 ## Install
 
