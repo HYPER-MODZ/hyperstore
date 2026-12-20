@@ -10,10 +10,10 @@ window.SITE_CONTENT.apps.push({
  "view": "iron-hero",
  "summary": "Hands-free counting game app. Say a word = +1, beat the boss every 30 minutes, with coins, a shop and automatic progress reports.",
  "tags": [
-  "Android v1.10",
+  "Android v1.12",
   "Voice counting"
  ],
- "download": "https://github.com/HYPER-MODZ/hyperstore/releases/download/v1.10/iron-hero.apk",
+ "download": "https://github.com/HYPER-MODZ/hyperstore/releases/download/v1.12/iron-hero.apk",
  "shots": [
   {
    "src": "images/apps/iron-hero/counting.jpg",
