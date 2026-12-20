@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Lakshitha — Apps, Prompts & Posts</title>
+<meta name="description" content="Lakshitha is an app builder from Sri Lanka. Explore his apps, AI prompts and posts, including Iron Hero, a hands-free counting game app.">
+<meta name="theme-color" content="#0f2a43">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="mark">L</span><span>Lakshitha<small>APPS · PROMPTS · POSTS</small></span></a>
+    <button class="iconbtn burger" id="burger" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="navlinks" id="navlinks">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#apps" data-nav="apps">Apps &amp; Software</a>
+      <a href="#prompts" data-nav="prompts">Prompts</a>
+      <a href="#posts" data-nav="posts">Posts</a>
+      <a href="#about" data-nav="about">About</a>
+    </nav>
+    <button class="iconbtn" id="searchOpen" aria-label="Search this website"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>
+  </div>
+</header>
+
+<main>
+<div class="view" id="view-home">
+  <div class="hero"><div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Welcome to my website</div>
+      <h1>Hi, I’m Lakshitha.<br>I build <span class="hl">apps people enjoy using.</span></h1>
+      <div class="tagline">My projects, in one place</div>
+      <p class="lead">I am an app builder from Sri Lanka. I build practical apps, AI prompts and posts, and share everything I make here. This is my home on the internet — new apps and posts will appear on this website.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#apps">Browse my apps</a>
+        <a class="btn btn-ghost" href="#posts">Read my posts</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>30 min</b><span>boss-fight periods in Iron Hero</span></div>
+        <div><b>1</b><span>app published here</span></div>
+        <div><b>Dec 2026</b><span>Iron Hero v1.10</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img class="hero-art" src="images/hero-illustration.jpg" alt="Illustration of Lakshitha building apps at a desk with a laptop and a boss-fight game">
+      <div class="float-chip fc1">🎤 Say a word = +1</div>
+      <div class="float-chip fc2">🏆 Beat the boss every 30 min</div>
+      <div class="phone-card"><img src="images/apps/iron-hero/screen.jpg" alt="Illustration of the Iron Hero boss fight: KO, plus 25 coins, with voice and +1 buttons"></div>
+    </div>
+  </div></div>
+
+  <section><div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">✦ Latest</div><h2>Latest on my website</h2><p>The newest apps, posts and prompts I added. This list grows as I upload more.</p></div>
+    <div class="carousel reveal" id="carousel" aria-label="Latest items">
+      <div class="track" id="track"></div>
+      <button class="car-btn prev" id="carPrev" aria-label="Previous">‹</button>
+      <button class="car-btn next" id="carNext" aria-label="Next">›</button>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">🔥 Trending</div><h2>Featured picks</h2><p>The work I am most proud of right now.</p></div>
+    <div class="featured reveal">
+      <div class="fbody">
+        <span class="rank">🔥 #1 Featured app</span>
+        <h3>Iron Hero — count by voice, beat the boss</h3>
+        <p>My hands-free counting game app. Say a word and it counts +1 without touching the phone. Every 30-minute period is a boss fight, with coins, a shop and automatic progress reports.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px"><span class="chip orange">Android app v1.10</span><span class="chip teal">Voice counting</span><span class="chip">English</span></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="#iron-hero">See how it works →</a><a class="btn btn-ghost" href="https://github.com/HYPER-MODZ/hyperstore/releases/download/v1.10/iron-hero.apk" download="iron-hero.apk">⬇ Download APK</a></div>
+      </div>
+      <div class="fimg"><img src="images/apps/iron-hero/screen.jpg" alt="Illustration of the Iron Hero boss fight: KO, plus 25 coins, with voice and +1 buttons"></div>
+    </div>
+    <div class="grid" id="featuredGrid" style="margin-top:20px"></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Categories</div><h2>Explore by category</h2></div>
+    <div class="cats" id="catTiles"></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="featured reveal" style="background:linear-gradient(120deg,#0e7c86,#0f2a43)">
+      <div class="fbody">
+        <span class="rank">👋 About me</span>
+        <h3>I build practical apps and games</h3>
+        <p>I love turning everyday problems into simple, fun software. My first app, Iron Hero, makes counting hands-free with your voice. Now I am sharing everything I make, here.</p>
+        <a class="btn btn-primary" href="#about">More about Lakshitha →</a>
+      </div>
+      <div class="fimg"><img src="images/hero-illustration.jpg" alt="Illustration of Lakshitha building apps at his desk" style="object-position:center"></div>
+    </div>
+  </div></section>
+</div>
+
+<div class="view" id="view-apps">
+  <div class="wrap page-head">
+    <div class="eyebrow">Category</div><h1>Apps &amp; Software</h1>
+    <p>Apps and software I built myself. Iron Hero is first — my new personal apps will be added here as I finish them. Open an app to see its screens in action.</p>
+  </div>
+  <section style="padding-top:30px"><div class="wrap">
+    <div class="filters" id="appFilters">
+      <button class="on" data-f="all">All</button><button data-f="app">Apps</button>
+      <button data-f="game">Games</button><button data-f="tool">Tools</button>
+    </div>
+    <div class="grid" id="appGrid"></div>
+  </div></section>
+</div>
+
+<div class="view" id="view-iron-hero">
+  <div class="wrap detail-hero">
+    <a class="backlink" href="#apps">← Back to Apps &amp; Software</a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
+      <span class="chip orange">Apps &amp; Software</span>
+      <span class="chip green">● v1.10 — available for download</span>
+      <span class="chip">December 2026</span>
+    </div>
+    <h1 style="font-size:clamp(2rem,5vw,3.1rem);max-width:780px">Iron Hero — a hands-free counting game app</h1>
+    <p style="color:var(--muted);font-size:1.12rem;max-width:720px;margin:14px 0 0">Iron Hero is an app I built to make counting easy and fun. It counts by voice while your hands stay free, and turns every 30-minute target into a boss fight you want to win.</p>
+    <div class="gallery">
+      <figure>
+        <div class="shot"><img src="images/apps/iron-hero/screen.jpg" alt="Illustration of the Iron Hero boss fight: KO, plus 25 coins"></div>
+        <figcaption>Iron Hero boss fight — boss beaten, coins earned</figcaption>
+      </figure>
+      <figure class="art">
+        <img src="images/hero-illustration.jpg" alt="Illustration of Lakshitha building apps with a boss-fight game beside him">
+        <figcaption><b>How it feels:</b> count with your voice, watch the boss fall, earn coins.</figcaption>
+      </figure>
+    </div>
+    <h2 style="font-size:1.55rem;margin:38px 0 6px">See it in action</h2>
+    <p style="color:var(--muted);margin:0;max-width:640px">Real screens from Iron Hero, with example numbers: counting toward a target, the boss-fight game, and the history calendar.</p>
+    <div data-app-gallery="iron-hero"></div>
+  </div>
+  <div class="wrap">
+    <div class="detail-grid">
+      <div class="prose">
+        <h2>Why I built it</h2>
+        <p>Counting repeated work by hand is slow and boring. Every time you stop to tap a phone or write a number, you lose focus — and the counting itself gives you no energy back.</p>
+        <p>I wanted counting to be <b>hands-free and fun</b>: say one word, get +1, and feel real progress toward your target. So I built Iron Hero, where every <b>30-minute period</b> becomes a small game you want to win.</p>
+        <h2>How Iron Hero works</h2>
+        <div class="steps">
+          <div class="step"><div class="num">1</div><h3>Say a word, count +1</h3><p>Pick your own word — like “Done” or “Hi”. Say it for each finished item. Your hands stay free, and a big tap button is there as backup.</p></div>
+          <div class="step"><div class="num">2</div><h3>Beat the boss</h3><p>Each 30-minute period is a boss fight. The villain’s health is your target — Sleepy, Hungry, Grumpy, Silly. Every count is a hit.</p></div>
+          <div class="step"><div class="num">3</div><h3>Progress is automatic</h3><p>When each period ends, your done / target / % is saved. A team-leader view shows progress for every period, with nothing to write down.</p></div>
+        </div>
+        <p>Win periods to earn <b>coins</b>, then unlock better tools and hero characters in the shop. Choose from <b>two hero roles</b>, challenge friends in friendly matches, and look back at past days in the calendar history. The app is in English, and if the internet drops, your counts wait safely offline and sync when it returns.</p>
+        <h2>Who it helps</h2>
+        <ul class="help-list">
+          <li><span class="tick">✓</span><div><b>No stopping to count</b><span>Voice counting keeps your hands free and your focus on the task, not on a tally sheet.</span></div></li>
+          <li><span class="tick">✓</span><div><b>No paper, no pencil, no lost counts</b><span>Every count is recorded the moment you say your word, period by period.</span></div></li>
+          <li><span class="tick">✓</span><div><b>Clear progress reports</b><span>A team-leader view shows done, target and percentage for every 30-minute period.</span></div></li>
+          <li><span class="tick">✓</span><div><b>Motivation to keep going</b><span>A boss to beat, coins to earn and friends to challenge make repeated counting feel like a game, not just a target.</span></div></li>
+          <li><span class="tick">✓</span><div><b>Honest history</b><span>Calendar history keeps past days safe, so progress is easy to look back on and share.</span></div></li>
+          <li><span class="tick">✓</span><div><b>For anyone counting toward a target</b><span>Two hero roles, a big tap backup and offline sync make it easy to use every day.</span></div></li>
+        </ul>
+        <h2>Features</h2>
+        <div class="skills">
+          <span class="chip">🎤 Voice counting</span><span class="chip">👆 Big tap backup</span>
+          <span class="chip">👹 Boss fight every 30 min</span><span class="chip">🪙 Coins &amp; shop</span>
+          <span class="chip">🦸 Hero characters</span><span class="chip">⚔️ Friendly matches</span>
+          <span class="chip">👀 Team-leader reports</span><span class="chip">📅 Calendar history</span>
+          <span class="chip">📴 Offline counts sync later</span><span class="chip">English</span>
+          <span class="chip">🔆 Keep-screen-on</span><span class="chip">🎮 2D and 3D game styles</span>
+        </div>
+        <h2>How to install</h2>
+        <div class="steps">
+          <div class="step"><div class="num">1</div><h3>Download the APK</h3><p>Tap the Download APK button on this page.</p></div>
+          <div class="step"><div class="num">2</div><h3>Tap the downloaded file</h3><p>Open it from your downloads or notification.</p></div>
+          <div class="step"><div class="num">3</div><h3>Allow install if asked</h3><p>If Android asks, allow installing from your browser.</p></div>
+          <div class="step"><div class="num">4</div><h3>Install and open</h3><p>Tap Install, then open Iron Hero.</p></div>
+          <div class="step"><div class="num">5</div><h3>Log in</h3><p>Log in with the username and PIN given to you by the app owner or your team leader.</p></div>
+        </div>
+        <h2>Honest status</h2>
+        <p>Iron Hero is at <b>version 1.10</b> (December 2026) as an Android app and web app. It is available here as a direct APK download (not a Play Store listing), and is being tested in real daily use — voice counting with a real microphone and everyday performance are still being confirmed. It is a small app growing step by step.</p>
+      </div>
+      <aside class="sidecard">
+        <div style="text-align:center;margin-bottom:16px">
+          <img src="images/apps/iron-hero/icon.webp" alt="Iron Hero app icon" style="width:92px;height:92px;border-radius:22px;margin:0 auto;box-shadow:var(--shadow)">
+          <h3 style="margin:12px 0 8px">Iron Hero</h3>
+          <span class="chip green">v1.10 · Dec 2026</span>
+        </div>
+        <div class="row"><span>Category</span><b>Apps &amp; Software</b></div>
+        <div class="row"><span>Made for</span><b>Anyone counting toward a target</b></div>
+        <div class="row"><span>Platform</span><b>Android + Web</b></div>
+        <div class="row"><span>Language</span><b>English</b></div>
+        <div class="row"><span>Built with</span><b>Web app · Cloudflare · Turso</b></div>
+        <p style="text-align:center;margin:18px 0 0;font-weight:800;font-size:.92rem">Iron Hero v1.10 · 529 KB · Android</p>
+        <div style="display:grid;gap:10px;margin-top:12px">
+          <a class="btn btn-primary" href="https://github.com/HYPER-MODZ/hyperstore/releases/download/v1.10/iron-hero.apk" download="iron-hero.apk" style="justify-content:center">⬇ Download APK</a>
+          <a class="btn btn-ghost" href="#post-why" style="justify-content:center">Read my story →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<div class="view" id="view-prompts">
+  <div class="wrap page-head">
+    <div class="eyebrow">Category</div><h1>AI Prompts</h1>
+    <p>Photo and video prompts for AI tools. Tap Copy and paste into your favourite AI app. My own best prompts are coming — these examples show the style.</p>
+  </div>
+  <section style="padding-top:30px"><div class="wrap">
+    <div class="filters" id="promptFilters">
+      <button class="on" data-f="all">All prompts</button>
+      <button data-f="photo">📷 Photo prompts</button>
+      <button data-f="video">🎬 Video prompts</button>
+    </div>
+    <div class="grid2" id="promptGrid"></div>
+  </div></section>
+</div>
+
+<div class="view" id="view-posts">
+  <div class="wrap page-head">
+    <div class="eyebrow">Category</div><h1>Posts</h1>
+    <p>Stories from my building journey — how an idea becomes an app, and what I learn on the way.</p>
+  </div>
+  <section style="padding-top:30px"><div class="wrap"><div class="grid" id="postGrid"></div></div></section>
+</div>
+
+<div class="view" id="view-post-why">
+  <div class="wrap detail-hero" style="max-width:820px">
+    <a class="backlink" href="#posts">← Back to Posts</a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
+      <span class="chip teal">Posts</span><span class="chip">December 2026</span><span class="chip">3 min read</span>
+    </div>
+    <h1 style="font-size:clamp(2rem,5vw,3rem)">Why I built Iron Hero</h1>
+    <img src="images/hero-illustration.jpg" alt="Illustration of Lakshitha building apps at his desk" style="border-radius:24px;box-shadow:var(--shadow-lg);margin:26px 0 8px;width:100%;aspect-ratio:2/1;object-fit:cover">
+    <div class="prose">
+      <p style="margin-top:22px">My name is Lakshitha, and I am an app builder from Sri Lanka. I like building practical apps that solve small, everyday problems in a fun way.</p>
+      <h2>The boring part</h2>
+      <p>Counting repeated work by hand breaks your focus. Stop, write a number, start again. It sounds small, but again and again it becomes slow and boring — and a boring target always feels harder than it really is.</p>
+      <h2>My idea: count with my voice</h2>
+      <p>When your hands are busy, your voice is still free. So I built an app where you say one word — “Done!” — and it counts +1. No stopping, no paper. Then I thought: if counting is a game, boredom loses. So every 30-minute period became a <b>boss fight</b>. The villain’s health is your target, and every count is a hit. Beat the boss, earn coins, and unlock better tools in the shop.</p>
+      <h2>Growing step by step</h2>
+      <p>Soon the app grew beyond the first idea: two hero roles, a team-leader view showing done, target and percentage for each period, friendly matches against friends, and a calendar of past days. If the internet drops, counts wait offline and sync later — nothing is lost.</p>
+      <p>Iron Hero is now at <b>version 1.10</b>, and I am testing it in real daily use. It is a small app built step by step — proof that a simple everyday problem can become software people enjoy using.</p>
+      <p style="margin-top:26px"><a class="btn btn-primary" href="#iron-hero">See the Iron Hero app page →</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="view" id="view-about">
+  <div class="wrap page-head">
+    <div class="eyebrow">About</div><h1>About Lakshitha</h1>
+    <p>App builder from Sri Lanka, and the person behind everything on this website.</p>
+  </div>
+  <section style="padding-top:34px"><div class="wrap about-grid">
+    <div class="profile reveal">
+      <div class="avatar">L</div>
+      <h2 style="font-size:1.5rem">Lakshitha</h2>
+      <p style="color:var(--muted);margin:6px 0 18px">App builder · Sri Lanka 🇱🇰</p>
+      <div class="row"><span>Focus</span><b>Practical apps &amp; games</b></div>
+      <div class="row"><span>First app</span><b>Iron Hero v1.10</b></div>
+      <div class="row"><span>Building</span><b>Apps, games, AI prompts</b></div>
+      <div class="row"><span>Location</span><b>Sri Lanka</b></div>
+      <div class="row" style="border:0"><span>Language</span><b>English</b></div>
+    </div>
+    <div class="prose">
+      <h2 style="margin-top:0">My story</h2>
+      <p>I am Lakshitha, an app builder from Sri Lanka. I build practical apps, games, prompts and posts, and I enjoy turning simple everyday ideas into software people can really use.</p>
+      <p>My first big app, <b>Iron Hero</b>, counts by voice and turns each 30-minute target into a boss fight. Now I am building more — personal apps, AI photo and video prompts, and posts about the journey. Everything new will appear on this website.</p>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="chip">📱 Android apps</span><span class="chip">🎤 Voice / hands-free UX</span>
+        <span class="chip">👥 Multi-user apps</span><span class="chip">☁️ Cloudflare Workers</span>
+        <span class="chip">🗄️ Databases</span><span class="chip">📴 Offline-first sync</span>
+        <span class="chip">💬 WhatsApp bots</span><span class="chip">🤖 AI prompts</span>
+        <span class="chip">English UI</span>
+      </div>
+      <h2>My journey</h2>
+      <ul class="timeline">
+        <li><b>2026 — Iron Hero is born</b><span>An idea for hands-free counting becomes a voice-counting boss-fight game, growing to v1.10 with shop characters and friendly matches.</span></li>
+        <li><b>2026 — Creative projects</b><span>Designing a colourful Vesak Thorana from my own hand-drawn sketch, and exploring AI photo and video prompts.</span></li>
+        <li><b>Next — More apps for real people</b><span>New personal apps and posts will be added to this website as I build them. This page is just the start.</span></li>
+      </ul>
+      <h2>Say hello</h2>
+      <p>Want an app for your idea or project? Copy this message and send it to me when my contact links go live here.</p>
+      <div class="msgbox" id="helloMsg">Hi Lakshitha! I saw your website and Iron Hero. I have an idea / question: …</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn btn-primary" data-copy="helloMsg">Copy message</button>
+        <button class="btn btn-ghost" disabled>WhatsApp — coming soon</button>
+        <a class="btn btn-ghost" href="https://github.com/HYPER-MODZ" target="_blank" rel="noopener">GitHub — HYPER-MODZ</a>
+      </div>
+      <p style="margin-top:18px">Tap <b>Download APK</b> on an app page and the file downloads straight to your phone.</p>
+    </div>
+  </div></section>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <a class="brand" href="#home" style="color:#fff"><span class="mark">L</span><span>Lakshitha</span></a>
+      <p style="margin:16px 0 0;max-width:340px">Practical apps, prompts and posts by Lakshitha, an app builder from Sri Lanka. New uploads coming soon.</p>
+    </div>
+    <div class="flinks"><h3>Categories</h3>
+      <a href="#apps">Apps &amp; Software</a><a href="#prompts">AI Prompts</a>
+      <a href="#posts">Posts</a><a href="#about">About Lakshitha</a>
+    </div>
+    <div class="flinks"><h3>Featured</h3>
+      <a href="#iron-hero">Iron Hero app</a>
+      <a href="#post-why">Why I built Iron Hero</a>
+      <a href="#home">Latest &amp; trending</a>
+    </div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Lakshitha · Made in Sri Lanka 🇱🇰</span><span>Built step by step, like Iron Hero.</span></div>
+</div></footer>
+
+<div class="overlay" id="searchOverlay" role="dialog" aria-label="Search">
+  <div class="searchbox">
+    <div class="bar">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      <input id="searchInput" type="search" placeholder="Search apps, prompts, posts…" autocomplete="off">
+      <button class="iconbtn" id="searchClose" aria-label="Close search">✕</button>
+    </div>
+    <div class="results" id="searchResults"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="content/content.js"></script>
+<script src="content/apps/iron-hero.js"></script>
+<script src="content/prompts/game-hero-character.js"></script>
+<script src="content/prompts/vesak-thorana-design.js"></script>
+<script src="content/prompts/clean-product-photo.js"></script>
+<script src="content/prompts/hero-fight-video-template.js"></script>
+<script src="content/posts/why-i-built-iron-hero.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
