@@ -194,3 +194,16 @@ footer .flinks a:hover{color:#fff}
  .app-shot:nth-child(2) .app-phone{transform:none}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Prompt post: result image, full prompt, tutorial tabs */
+.prompt-result{margin:22px 0}
+.prompt-result img{width:100%;border-radius:24px;box-shadow:var(--shadow-lg)}
+.prompt-result figcaption{color:var(--muted);font-size:.9rem;margin-top:10px;text-align:center}
+.prompt-full{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:18px;font-size:.95rem;line-height:1.65;white-space:pre-wrap;word-break:break-word}
+.tool-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tool-tab{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.tool-tab.on{background:var(--orange);border-color:var(--orange);color:#fff}
+.tool-panel{display:none;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.tool-panel.on{display:block}
+.tool-steps{margin:0;padding-left:22px;display:grid;gap:10px;font-size:.97rem;line-height:1.55}
+.tips-list{margin:10px 0 30px;padding-left:22px;display:grid;gap:8px;color:var(--muted);line-height:1.55}
