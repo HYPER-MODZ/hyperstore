@@ -9,9 +9,9 @@ window.SITE_CONTENT.apps.push({
  icon: "images/apps/aliya-hui/icon.webp",
  view: "aliya-hui",
  summary: "Funny village night-guard game. A wild elephant comes to your Sri Lankan village every night — gather the villagers, wave your flame torch, and scold it back to the forest before time runs out.",
- tags: ["Android v1.6", "Play online free", "Works offline"],
+ tags: ["Android v1.8", "Play online free", "Works offline"],
  play: "https://aliya-hui.vercel.app/",
- download: "https://aliya-hui.vercel.app/aliya-hui-v1.6.apk",
+ download: "https://aliya-hui.vercel.app/aliya-hui-v1.8.apk",
  shotsWide: true,
  shots: [
   {
