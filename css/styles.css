@@ -207,3 +207,11 @@ footer .flinks a:hover{color:#fff}
 .tool-panel.on{display:block}
 .tool-steps{margin:0;padding-left:22px;display:grid;gap:10px;font-size:.97rem;line-height:1.55}
 .tips-list{margin:10px 0 30px;padding-left:22px;display:grid;gap:8px;color:var(--muted);line-height:1.55}
+
+/* Landscape game screenshots (Aliya Hui) */
+.app-gallery.wide{grid-template-columns:1fr;gap:26px}
+.app-gallery.wide .app-shot{width:min(100%,760px);margin:0 auto}
+.app-gallery.wide .app-phone{border-radius:22px;padding:8px}
+.app-gallery.wide .app-phone::before{display:none}
+.app-gallery.wide .app-phone img{aspect-ratio:16/9;object-fit:cover;border-radius:16px}
+.app-gallery.wide .app-shot:nth-child(1) .app-phone,.app-gallery.wide .app-shot:nth-child(2) .app-phone,.app-gallery.wide .app-shot:nth-child(3) .app-phone{transform:none}
