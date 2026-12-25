@@ -2,7 +2,7 @@
 var DATA = window.SITE_CONTENT;
 
 var CATS=[
- {view:"apps",title:"Apps & Software",desc:"Apps I built myself, starting with Iron Hero.",count:"1 app · more coming",bg:"#ffe8d9",fg:"#f2620f",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>'},
+ {view:"apps",title:"Apps & Software",desc:"Apps and games I built myself — Iron Hero and Aliya Hui.",count:"1 app · 1 game · more coming",bg:"#ffe8d9",fg:"#f2620f",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>'},
  {view:"prompts",title:"AI Prompts",desc:"Copy-ready photo and video prompts for AI tools.",count:"1 photo prompt · more coming",bg:"#e2f3f4",fg:"#0e7c86",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8L19 20.5l-.8-1.9-2-.8 2-.8z"/></svg>'},
  {view:"posts",title:"Posts",desc:"Stories from my building journey and what I learn.",count:"1 post · more coming",bg:"#dcfce7",fg:"#15803d",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h14v16H5z"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg>'},
  {view:"about",title:"About",desc:"Who I am, what I build, and my skills.",count:"Meet Lakshitha",bg:"#fef3c7",fg:"#b45309",icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/></svg>'}
@@ -18,6 +18,7 @@ var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* Latest carousel */
 var latest=[
+ {kicker:"🐘 New game",title:"Aliya Hui — scold the elephant out of the village",desc:"My funny village night-guard game is here. Play free online, or download the Android APK and play offline.",date:"December 2026",img:"images/apps/aliya-hui/scold.webp",view:"aliya-hui",cta:"See the game"},
  {kicker:"📱 New app",title:"Iron Hero — count by voice, beat the boss",desc:"My hands-free counting game app is here. See how voice counting and boss fights work.",date:"December 2026",img:"images/apps/iron-hero/screen.jpg",view:"iron-hero",cta:"See the app"},
  {kicker:"✍️ New post",title:"Why I built Iron Hero",desc:"Counting by hand breaks focus. One idea fixed it: let my voice do the counting.",date:"December 2026",img:"images/hero-illustration.jpg",view:"post-why",cta:"Read the story"},
  {kicker:"🤖 New prompt",title:"Dreamy Sunset Collage — photo prompt",desc:"My first real prompt: your silhouette at sunset with a floating frame of eyes. Copy it and see how to make it.",date:"December 2026",img:"images/prompts/dreamy-sunset-collage.jpg",view:"prompt-dreamy-sunset-collage",cta:"See the prompt"}
@@ -46,7 +47,7 @@ function appCard(a){return '<article class="card tilt reveal"><div class="thumb-
  +'<div class="meta"><span class="chip '+a.badgeClass+'">'+a.badge+'</span><span class="date">'+a.date+'</span></div>'
  +'<h3>'+esc(a.title)+'</h3><p>'+esc(a.summary)+'</p>'
  +'<div class="meta">'+a.tags.map(function(t){return '<span class="chip">'+esc(t)+'</span>'}).join("")+'</div>'
- +'<div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center"><a class="go" href="#'+a.view+'">See how it works →</a>'+(a.download?'<a class="go" href="'+a.download+'" download="iron-hero.apk">⬇ Download APK</a>':'')+'</div></div></article>'}
+ +'<div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center"><a class="go" href="#'+a.view+'">See how it works →</a>'+(a.play?'<a class="go" href="'+a.play+'" target="_blank" rel="noopener">▶ Play online</a>':'')+(a.download?'<a class="go" href="'+a.download+'" download>⬇ Download APK</a>':'')+'</div></div></article>'}
 function postCard(p){return '<article class="card tilt reveal"><img class="thumb" src="'+p.img+'" alt=""><div class="body">'
  +'<div class="meta"><span class="chip teal">Post</span><span class="date">'+p.date+'</span></div>'
  +'<h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p>'
@@ -56,7 +57,7 @@ function emptyCard(t,d){return '<div class="empty-card reveal"><div><div class="
 function renderApps(f){
  var html=DATA.apps.filter(function(a){return f==="all"||a.type===f}).map(appCard).join("");
  if(f==="all"||f==="app")html+=emptyCard("Next app coming soon","Lakshitha will add his new personal apps here.");
- if(f==="all"||f==="game")html+=emptyCard("Games coming soon","Fun small games will appear in this category.");
+ if(f==="game"&&!DATA.apps.some(function(a){return a.type==="game"}))html+=emptyCard("Games coming soon","Fun small games will appear in this category.");
  if(f==="tool")html+=emptyCard("Tools coming soon","Useful small software tools will appear here.");
  document.getElementById("appGrid").innerHTML=html;bindDynamic();
 }
@@ -133,7 +134,7 @@ wireFilters("appFilters",renderApps);wireFilters("promptFilters",renderPrompts);
    captions in normal page flow. Future app posts show their images
    the same simple way. */
 function appGalleryHTML(a){
- return '<div class="app-gallery" aria-label="'+esc(a.title)+' example screens">'
+ return '<div class="app-gallery'+(a.shotsWide?" wide":"")+'" aria-label="'+esc(a.title)+' example screens">'
   +a.shots.map(function(s,i){
    return '<figure class="app-shot reveal"><div class="app-phone"><img src="'+s.src+'" alt="'+esc(s.alt)+'"'+(i>0?' loading="lazy"':"")+'></div>'
     +'<figcaption><b>'+(i+1)+' · '+esc(s.title)+'</b><span>'+esc(s.text)+'</span></figcaption></figure>'}).join("")
@@ -147,8 +148,8 @@ function renderPostGalleries(){
 }
 
 /* Routing */
-var VIEWS=["home","apps","prompts","posts","about","iron-hero","post-why","prompt-post"];
-var NAVMAP={"iron-hero":"apps","post-why":"posts","prompt-post":"prompts"};
+var VIEWS=["home","apps","prompts","posts","about","iron-hero","aliya-hui","post-why","prompt-post"];
+var NAVMAP={"iron-hero":"apps","aliya-hui":"apps","post-why":"posts","prompt-post":"prompts"};
 function show(view){
  if(view.indexOf("prompt-")===0&&renderPromptPost(view.slice(7)))view="prompt-post";
  if(VIEWS.indexOf(view)<0)view="home";
